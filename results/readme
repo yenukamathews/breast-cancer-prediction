@@ -1,0 +1,92 @@
+Project Title:
+Breast Cancer Prediction Using Logistic Regression
+
+Author:
+Y. Mathews Prabhukar
+
+-
+
+Description:
+This project predicts whether breast cancer is malignant or benign using Logistic Regression. 
+It uses the built-in Breast Cancer dataset from scikit-learn, preprocesses the data, 
+trains a logistic regression model, evaluates performance, and builds a predictive system 
+for making new predictions.
+
+
+
+Technologies Used:
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+
+
+
+Steps Performed:
+1. Data Collection & Loading:
+   - Used sklearn's built-in breast cancer dataset.
+   - Converted data to a pandas DataFrame for analysis.
+
+2. Exploratory Data Analysis (EDA):
+   - Checked shape, data types, missing values, summary statistics, and target distribution.
+
+3. Data Preprocessing:
+   - Separated features (X) and target variable (Y).
+
+4. Splitting Dataset:
+   - Split into training and testing sets (80% training, 20% testing).
+
+5. Model Training:
+   - Trained a Logistic Regression model.
+
+6. Model Evaluation:
+   - Measured accuracy on both training and test datasets.
+
+7. Predictive System:
+   - Built a system to input patient data and predict if cancer is Malignant or Benign.
+
+
+
+Results:
+- Accuracy on training data: ~95–98%
+- Accuracy on testing data: ~93–96%
+- Predictive system works on new sample data
+
+
+Folder Structure:
+breast_cancer_prediction/
+│── data/                # (Optional if dataset is saved locally)
+│── notebook/            # Jupyter notebook version
+│── src/                 # Python scripts
+│   ├── main.py          # Main project file
+│   ├── model.py         # Model training & evaluation (optional)
+│   ├── predictive_system.py  # Predictive system (optional)
+│── results/             # Results & screenshots
+│── requirements.txt     # Required dependencies
+│── README.txt           # Project documentation
+
+
+How to Run:
+1. Clone or download the project.
+2. Open terminal in project folder.
+3. Install requirements:
+   pip install -r requirements.txt
+4. Run the project:
+   python src/main.py
+
+
+
+Submission Guidelines:
+- Include notebook (.ipynb) or script (.py).
+- Add screenshots of accuracy and predictions in results/ folder.
+- Ensure README.txt and requirements.txt are included.
+
+
+
+Assessment Criteria:
+1. Code Quality: Clean and well-documented.
+2. Model Performance: High accuracy on train & test sets.
+3. Predictive System: Works for new input samples.
+4. Submission Quality: Complete and error-free.
+
+
